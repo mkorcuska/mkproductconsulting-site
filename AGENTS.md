@@ -12,7 +12,7 @@
 - Services: fractional/interim product leadership (CPO, VP Product or Head of
   Product — "fractional CPO" alone is too limiting), product strategy / AI
   roadmap / US expansion, coaching for individual contributors and new
-  managers (featured; introductory offer is five free 45-minute sessions),
+  managers (featured; introductory offer is three free 45-minute sessions),
   and presentation preparation (two or more working sessions).
 - English is the source. French pages under `fr/` are translations of the
   same offering: every content change must be applied in both languages in
