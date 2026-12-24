@@ -17,6 +17,8 @@ h2{font-size:clamp(1.8rem,3.4vw,2.6rem);margin:0 0 .6em}
 h3{font-size:1.45rem;margin:.2em 0 .45em}
 .sub{font-size:1.22rem;color:var(--muted);max-width:46rem}
 .hero p{max-width:46rem;font-size:1.06rem}
+ul.credentials{max-width:46rem;margin:.35em 0 .9em;padding-left:1.2em;font-size:1.06rem}
+ul.credentials li{margin:.2em 0}
 .cta{display:flex;gap:14px;flex-wrap:wrap;margin:34px 0 8px}
 .btn{display:inline-block;background:var(--ink);color:#fff;padding:13px 24px;border-radius:3px;font-weight:600}
 .btn:hover{background:var(--accent);text-decoration:none}
