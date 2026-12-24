@@ -18,6 +18,6 @@
   same offering: every content change must be applied in both languages in
   the same commit. Use formal "vous" in French.
 - Never invent testimonials, client names, metrics or results.
-- No secrets in this repo. Email is via Resend (as on seesome.art); any API
-  key belongs in the form handler's environment variables.
+- No secrets in this repo. Contact is by email, LinkedIn, and the Google
+  Calendar appointment page.
 - Keep the `/expertise-services/` URL for SEO continuity.
