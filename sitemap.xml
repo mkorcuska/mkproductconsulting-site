@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://www.mkproductconsulting.com/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mkproductconsulting.com/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.mkproductconsulting.com/fr/"/></url>
+  <url><loc>https://www.mkproductconsulting.com/expertise-services/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mkproductconsulting.com/expertise-services/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.mkproductconsulting.com/fr/services/"/></url>
+  <url><loc>https://www.mkproductconsulting.com/fr/</loc></url>
+  <url><loc>https://www.mkproductconsulting.com/fr/services/</loc></url>
+</urlset>

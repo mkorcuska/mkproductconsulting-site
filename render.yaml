@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: mkproductconsulting
+    runtime: static
+    buildCommand: ""
+    staticPublishPath: .
+    routes:
+      - type: redirect
+        source: /services
+        destination: /expertise-services/
+    headers:
+      - path: /*
+        name: X-Content-Type-Options
+        value: nosniff
+      - path: /*
+        name: Referrer-Policy
+        value: strict-origin-when-cross-origin
