@@ -2,12 +2,18 @@ services:
   - type: web
     name: mkproductconsulting
     runtime: static
-    buildCommand: ""
+    buildCommand: "true"
     staticPublishPath: .
     routes:
       - type: redirect
         source: /services
         destination: /expertise-services/
+      - type: redirect
+        source: /home
+        destination: /
+      - type: redirect
+        source: /home/
+        destination: /
     headers:
       - path: /*
         name: X-Content-Type-Options
@@ -15,3 +21,19 @@ services:
       - path: /*
         name: Referrer-Policy
         value: strict-origin-when-cross-origin
+
+  - type: web
+    name: mkproductconsulting-form
+    runtime: python
+    buildCommand: "true"
+    startCommand: python3 form-handler/app.py
+    healthCheckPath: /health
+    envVars:
+      - key: RESEND_API_KEY
+        sync: false
+      - key: CONTACT_TO
+        value: mkorcuska@gmail.com
+      - key: CONTACT_FROM
+        value: MK Product Consulting <noreply@mkproductconsulting.com>
+      - key: ALLOWED_ORIGINS
+        value: https://www.mkproductconsulting.com,https://mkproductconsulting.com

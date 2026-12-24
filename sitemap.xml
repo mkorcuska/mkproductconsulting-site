@@ -6,6 +6,14 @@
   <url><loc>https://www.mkproductconsulting.com/expertise-services/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.mkproductconsulting.com/expertise-services/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.mkproductconsulting.com/fr/services/"/></url>
+  <url><loc>https://www.mkproductconsulting.com/experience/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mkproductconsulting.com/experience/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.mkproductconsulting.com/fr/experience/"/></url>
+  <url><loc>https://www.mkproductconsulting.com/contact/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mkproductconsulting.com/contact/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.mkproductconsulting.com/fr/contact/"/></url>
   <url><loc>https://www.mkproductconsulting.com/fr/</loc></url>
   <url><loc>https://www.mkproductconsulting.com/fr/services/</loc></url>
+  <url><loc>https://www.mkproductconsulting.com/fr/experience/</loc></url>
+  <url><loc>https://www.mkproductconsulting.com/fr/contact/</loc></url>
 </urlset>
