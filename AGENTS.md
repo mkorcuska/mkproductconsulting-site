@@ -16,7 +16,7 @@
   and presentation preparation (two or more working sessions).
 - English is the source. French pages under `fr/` are translations of the
   same offering: every content change must be applied in both languages in
-  the same commit. Use formal "vous" in French. French tech usage keeps English product terms: "roadmap" (never "feuille de route"), "Product Management" (never "gestion de produit"), and English role titles (CPO, VP Product, Head of Product).
+  the same commit. Use formal "vous" in French. French tech usage keeps English product terms: "roadmap" (never "feuille de route"), "Product Management" (never "gestion de produit"), English role titles (CPO, VP Product, Head of Product), and tech franglais such as "contributeurs individuels" for individual contributors. "Direction produit", "conseil produit", "stratégie produit" and "à temps partagé" are approved French terms.
 - Never invent testimonials, client names, metrics or results.
 - No secrets in this repo. Contact is by email, LinkedIn, and the Google
   Calendar appointment page.
