@@ -16,4 +16,12 @@
   <url><loc>https://www.mkproductconsulting.com/fr/services/</loc></url>
   <url><loc>https://www.mkproductconsulting.com/fr/experience/</loc></url>
   <url><loc>https://www.mkproductconsulting.com/fr/contact/</loc></url>
+  <url><loc>https://www.mkproductconsulting.com/legal-notice/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mkproductconsulting.com/legal-notice/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.mkproductconsulting.com/fr/mentions-legales/"/></url>
+  <url><loc>https://www.mkproductconsulting.com/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.mkproductconsulting.com/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.mkproductconsulting.com/fr/confidentialite/"/></url>
+  <url><loc>https://www.mkproductconsulting.com/fr/mentions-legales/</loc></url>
+  <url><loc>https://www.mkproductconsulting.com/fr/confidentialite/</loc></url>
 </urlset>
