@@ -5,7 +5,7 @@
 <rect x="930" y="60" width="250" height="76" rx="38" fill="#FFFFFF" opacity="0.94"/>
 <text x="1055" y="110" text-anchor="middle" fill="#10243E">Not her</text>
 <line x1="1030" y1="136" x2="990" y2="430" stroke="#10243E" stroke-width="8" marker-end="url(#a)"/>
-<rect x="60" y="60" width="290" height="76" rx="38" fill="#10243E" opacity="0.94"/>
-<text x="205" y="110" text-anchor="middle" fill="#FFFFFF">Choose her</text>
-<line x1="180" y1="136" x2="150" y2="270" stroke="#10243E" stroke-width="8" marker-end="url(#a)"/>
+<rect x="430" y="60" width="290" height="76" rx="38" fill="#10243E" opacity="0.94"/>
+<text x="575" y="110" text-anchor="middle" fill="#FFFFFF">Choose her</text>
+<line x1="620" y1="136" x2="695" y2="400" stroke="#10243E" stroke-width="8" marker-end="url(#a)"/>
 </g></svg>
